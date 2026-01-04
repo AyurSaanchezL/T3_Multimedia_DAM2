@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Multimedia</string>
+    <string name="tituloInicio">Práctica de MULTIMEDIA</string>
+
+    <string name="btnLogo">Actividad dibujo</string>
+    <string name="btnAudio">Actividad audio</string>
+    <string name="btnVideo">Actividad vídeo</string>
+
+    <string name="tituloCancion">Título canción</string>
+    <string name="portada">Portada</string>
+    <string name="btn_play_pause">Play pause</string>
+    <string name="siguiente">Next</string>
+
+    <string name="grabarVideo">Grabar vídeo</string>
+
+    <string name="volver">Volver</string>
+</resources>
